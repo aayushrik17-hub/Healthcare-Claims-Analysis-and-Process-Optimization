@@ -1,0 +1,7 @@
+Business Area,Observation,Recommendation
+Claim Denial Analysis,"Invalid Insurance Details is the most frequent recorded denial/rejection reason, with 210 claims (15.18% of denied and rejected claims).","Review the affected claim records and introduce targeted documentation, eligibility or coding checks as appropriate."
+Insurance Provider Performance,UnitedHealthcare has the highest observed denial rate (17.49%) among the listed providers.,"Review denial patterns and claim requirements for this insurer. Investigate whether documentation, eligibility or submission issues are contributing to the rate."
+Department Performance,Cardiology has the highest observed denial rate (18.89%) among the departments.,"Review claim submission workflows, documentation practices and coding procedures in this department."
+Payment Processing,Unknown has the longest average payment time (26.19 days) among insurers with paid claims.,Review reimbursement timelines and establish payment follow-up procedures for claims exceeding the organization's target.
+Pending Claims,"795 claims are pending, representing a billed value of 10284791.34. Average pending age is 371.46 days.",Introduce an aging-based follow-up process and prioritize older pending claims for investigation.
+Financial Performance,"The difference between total billed and total paid amounts is 35343269.88. This is a billed-to-paid gap, not necessarily outstanding receivables.","Reconcile billed, approved, denied, rejected and pending claims to identify the actual collectible outstanding amount."
